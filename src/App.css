@@ -1,0 +1,24 @@
+a {
+  font-size: 30px;
+  text-decoration: none;
+  color: black;
+  font-family: fantasy;
+}
+
+li {
+  list-style: none;
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.click {
+  background-color: green;
+  padding: 4px;
+}
+
+.notclick {
+  background-color: pink;
+}
